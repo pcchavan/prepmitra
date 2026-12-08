@@ -1,0 +1,11 @@
+{
+  "name": "prepmitra",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "A local-first prep and ingredient planner for Indian home bakers and tiffin services.",
+  "scripts": {
+    "dev": "node scripts/serve.mjs",
+    "test": "node --test"
+  }
+}

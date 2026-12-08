@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f7f5f0">
+    <meta name="description" content="A calmer prep plan for Indian home bakers and tiffin kitchens. Use stock by expiry, spot shortages, and plan tomorrow's prep.">
+    <title>PrepMitra — tomorrow, sorted</title>
+    <link rel="manifest" href="./manifest.webmanifest">
+    <link rel="icon" href="./assets/prepmitra-mark.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="./styles.css">
+  </head>
+  <body>
+    <header class="topbar">
+      <a class="brand" href="#top" aria-label="PrepMitra home"><span class="brand-mark" aria-hidden="true"><img src="./assets/prepmitra-mark.svg" alt=""></span><span>prep<span class="brand-weight">mitra</span><small>YOUR KITCHEN, IN RHYTHM</small></span></a>
+      <div class="topbar-right"><span class="local-badge"><span></span> Private · saved on this device</span><button class="icon-button" id="reset-demo" type="button" title="Restore the demo workspace" aria-label="Restore demo data"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12a9 9 0 1 0 2.64-6.36L3 8.3M3 3v5.3h5.3M12 7v5l3.2 1.8"/></svg></button></div>
+    </header>
+
+    <main id="top" class="page-shell">
+      <section class="welcome-row" aria-labelledby="page-title">
+        <div><p class="eyebrow"><span class="eyebrow-line"></span> THE DAY BEFORE, MADE EASIER</p><h1 id="page-title">Tomorrow, <em>sorted.</em></h1><p class="welcome-copy">Know what to prep, what to use first, and what needs a top-up.</p></div>
+        <div class="workspace-switch" role="group" aria-label="Choose a sample kitchen">
+          <span class="switch-label">YOUR WORKSPACE</span>
+          <div class="switch-buttons"><button type="button" data-profile="bakery" aria-pressed="true"><span aria-hidden="true">✳</span> Home bakery</button><button type="button" data-profile="tiffin" aria-pressed="false"><span aria-hidden="true">◒</span> Tiffin service</button></div>
+        </div>
+      </section>
+
+      <section class="date-strip" aria-label="Prep plan settings"><div class="date-label"><span class="date-icon" aria-hidden="true">◷</span><div><strong>Planning for</strong><small id="profile-note">Small-batch bakes, ready for tomorrow.</small></div></div><label class="date-control">PREP DAY<input id="prep-date" type="date"></label><label class="date-control warning-control">WARN ME WITHIN<select id="warning-days"><option value="1">1 day</option><option value="2" selected>2 days</option><option value="3">3 days</option><option value="5">5 days</option><option value="7">7 days</option></select></label></section>
+
+      <section class="metrics" aria-label="Tomorrow at a glance"><article class="metric-card metric-orders"><span class="metric-icon" aria-hidden="true">↗</span><span class="metric-label">ORDERS TO MAKE</span><strong id="order-total">00</strong><small>across <span id="profile-label">Home bakery</span></small></article><article class="metric-card metric-risk"><span class="metric-icon" aria-hidden="true">✳</span><span class="metric-label">STOCK AT RISK</span><strong id="risk-total">₹0</strong><small>estimated value expiring soon</small></article><article class="metric-card metric-shortage"><span class="metric-icon" aria-hidden="true">⌁</span><span class="metric-label">TO TOP UP</span><strong id="shortage-total">00</strong><small>ingredients short for this plan</small></article><article class="metric-note"><span class="note-spark" aria-hidden="true">✳</span><p>Good prep starts with<br><strong>what you already have.</strong></p><span class="note-scribble" aria-hidden="true">↗</span></article></section>
+
+      <section class="work-grid" aria-label="Prep planning workspace"><article class="panel orders-panel"><div class="panel-heading"><div><p class="eyebrow">01 / YOUR ORDERS</p><h2>What’s on the menu?</h2><p class="panel-subtitle">Adjust tomorrow’s counts to match what came in.</p></div><span class="heading-mark" aria-hidden="true">↗</span></div><div id="order-list" class="order-list"></div><div class="panel-footer"><span class="mini-check" aria-hidden="true">✓</span>Just counts. No customer details needed.</div></article>
+
+        <article class="panel prep-panel"><div class="panel-heading"><div><p class="eyebrow">02 / YOUR PREP PLAN</p><h2>Use this first.</h2><p class="panel-subtitle" id="prep-subtitle">For tomorrow · 7 orders</p></div><span class="prep-tag"><span></span> FEFO plan</span></div><div id="prep-list" class="prep-list"></div><div class="prep-panel-footer"><span>FEFO = first expiry, first out</span><span class="footer-leaf" aria-hidden="true">✳</span></div></article></section>
+
+      <section class="panel stock-panel"><div class="stock-heading"><div><p class="eyebrow">03 / WHAT YOU HAVE</p><h2>Ingredient batches</h2><p class="panel-subtitle">Change quantities or dates to match your kitchen. Your edits stay on this device.</p></div><span class="stock-count"><span id="risk-count">0</span> batches expiring soon</span></div><div class="stock-columns" aria-hidden="true"><span>INGREDIENT / BATCH</span><span>ON HAND</span><span>BEST BEFORE</span></div><div id="stock-list" class="stock-list"></div><div class="stock-panel-footer"><span class="privacy-lock" aria-hidden="true">⌑</span> Your kitchen data stays in this browser. Nothing is uploaded.</div></section>
+
+      <section class="risk-section"><div class="risk-heading"><div><p class="eyebrow"><span class="risk-heading-star" aria-hidden="true">✳</span> A LITTLE HEADS-UP</p><h2>Use it before it’s gone.</h2></div><span class="risk-caption">Left over after tomorrow’s plan</span></div><div id="risk-list" class="risk-list"></div></section>
+      <footer class="page-footer"><span>Made for small kitchens with big heart <span aria-hidden="true">♥</span></span><span>PrepMitra <i>·</i> a thoughtful prep companion</span></footer>
+      <p id="live-message" class="sr-only" role="status" aria-live="polite"></p>
+    </main>
+    <script type="module" src="./app.js"></script>
+  </body>
+</html>

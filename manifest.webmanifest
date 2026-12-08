@@ -1,0 +1,10 @@
+{
+  "name": "PrepMitra — tomorrow, sorted",
+  "short_name": "PrepMitra",
+  "description": "A thoughtful prep companion for Indian home bakers and tiffin services.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f7f5f0",
+  "theme_color": "#f7f5f0",
+  "icons": [{ "src": "./assets/prepmitra-mark.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }]
+}
